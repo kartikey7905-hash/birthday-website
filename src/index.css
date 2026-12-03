@@ -1,0 +1,18 @@
+:root {
+  --bg: #14121f;
+  --pink: #ff3d7f;
+  --soft-pink: #ffb3dc;
+  --paper: #fdf1dc;
+  --ink: #a4553f;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body, #root { height: 100%; }
+body {
+  background: var(--bg);
+  color: #fff;
+  font-family: Montserrat, sans-serif;
+  overflow: hidden;
+}
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+button:focus-visible { outline: 2px solid var(--soft-pink); outline-offset: 4px; }
+.script { font-family: 'Dancing Script', cursive; font-weight: 500; }
